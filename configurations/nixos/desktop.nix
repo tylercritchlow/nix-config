@@ -14,15 +14,6 @@
     ../../modules/nixos/btrfs.nix
   ];
 
-  nixpkgs.overlays = [ inputs.nix-cachyos-kernel.overlays.pinned ];
-
-  nix.settings = {
-    extra-substituters = [ "https://cache.lantian.pub/lantian" ];
-    extra-trusted-public-keys = [ "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ=" ];
-  };
-
-  boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-bore-lto-zen4;
-
   boot.loader.limine.enable = true;
   boot.loader.limine.maxGenerations = 10;
   boot.loader.limine.extraEntries = ''

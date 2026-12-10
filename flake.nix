@@ -19,12 +19,6 @@
     plasma-manager.url = "github:nix-community/plasma-manager";
     plasma-manager.inputs.nixpkgs.follows = "nixpkgs";
     plasma-manager.inputs.home-manager.follows = "home-manager";
-
-    # CachyOS-patched kernels. The "release" branch is built by upstream Hydra
-    # and guaranteed present in the lantian Attic cache.
-    # Do NOT override its nixpkgs input: that would cause a mismatch between the
-    # CachyOS patches and the kernel version.
-    nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
   };
 
   outputs =
