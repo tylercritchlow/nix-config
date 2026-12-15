@@ -23,6 +23,9 @@
       path: guid(4926dbf6-be34-4783-a43e-f8c4e62fabd8):/EFI/Microsoft/Boot/bootmgfw.efi
   '';
   boot.loader.efi.canTouchEfiVariables = true;
+  boot.loader.limine.secureBoot.enable = true;
+
+  environment.systemPackages = [ pkgs.sbctl ];
 
   networking.hostName = "tylers-desktop-nix";
   networking.networkmanager.enable = true;
