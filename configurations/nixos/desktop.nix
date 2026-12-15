@@ -14,6 +14,7 @@
     ../../modules/nixos/btrfs.nix
   ];
 
+  boot.kernelPackages = pkgs.linuxPackages_zen;
   boot.loader.limine.enable = true;
   boot.loader.limine.maxGenerations = 10;
   boot.loader.limine.extraEntries = ''
