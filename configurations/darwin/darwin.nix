@@ -24,6 +24,8 @@ in
 
   home-manager.backupCommand = ''mv "$FILE" "$FILE.bak.$(date +%Y%m%d%H%M%S)"'';
 
+  services.tailscale.enable = true;
+
   security.pam.services.sudo_local = {
     enable = true;
     reattach = true;
