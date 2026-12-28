@@ -28,6 +28,7 @@
     enable = true;
     shortcut = "n";
     mouse = true;
+    focusEvents = true;
     terminal = "screen-256color";
     baseIndex = 1;
     extraConfig = builtins.readFile ./tmux.conf;

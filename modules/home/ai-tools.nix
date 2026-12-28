@@ -2,7 +2,7 @@
 { pkgs, ... }:
 {
   home.packages = [
-    pkgs.cursor-cli
+    pkgs.grok-build
     pkgs.codex
     pkgs.grok-bot
     pkgs.claude-code
